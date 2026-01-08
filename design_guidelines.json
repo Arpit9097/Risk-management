@@ -1,0 +1,169 @@
+{
+  "design_system": {
+    "typography": {
+      "font_family": {
+        "heading": "Playfair Display, serif",
+        "body": "Manrope, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-medium",
+        "h4": "text-xl md:text-2xl font-medium",
+        "body_large": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed",
+        "body_small": "text-sm leading-normal",
+        "caption": "text-xs text-muted-foreground uppercase tracking-wider"
+      }
+    },
+    "colors": {
+      "light": {
+        "background": "#F8FAFC",
+        "foreground": "#0F172A",
+        "card": "#FFFFFF",
+        "card_foreground": "#0F172A",
+        "popover": "#FFFFFF",
+        "popover_foreground": "#0F172A",
+        "primary": "#0F172A",
+        "primary_foreground": "#F8FAFC",
+        "secondary": "#F1F5F9",
+        "secondary_foreground": "#0F172A",
+        "muted": "#F1F5F9",
+        "muted_foreground": "#64748B",
+        "accent": "#F1F5F9",
+        "accent_foreground": "#0F172A",
+        "destructive": "#EF4444",
+        "destructive_foreground": "#F8FAFC",
+        "border": "#E2E8F0",
+        "input": "#E2E8F0",
+        "ring": "#0F172A",
+        "risk_low": "#10B981",
+        "risk_medium": "#F59E0B",
+        "risk_high": "#EF4444"
+      },
+      "dark": {
+        "background": "#020617",
+        "foreground": "#F8FAFC",
+        "card": "#0F172A",
+        "card_foreground": "#F8FAFC",
+        "popover": "#0F172A",
+        "popover_foreground": "#F8FAFC",
+        "primary": "#F8FAFC",
+        "primary_foreground": "#0F172A",
+        "secondary": "#1E293B",
+        "secondary_foreground": "#F8FAFC",
+        "muted": "#1E293B",
+        "muted_foreground": "#94A3B8",
+        "accent": "#1E293B",
+        "accent_foreground": "#F8FAFC",
+        "destructive": "#7F1D1D",
+        "destructive_foreground": "#F8FAFC",
+        "border": "#1E293B",
+        "input": "#1E293B",
+        "ring": "#D1D5DB",
+        "risk_low": "#059669",
+        "risk_medium": "#D97706",
+        "risk_high": "#DC2626"
+      }
+    },
+    "visual_enhancers": {
+      "glassmorphism": "bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl border border-white/20 shadow-sm",
+      "borders": "border border-border/50",
+      "shadows": {
+        "card": "shadow-[0_2px_8px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300",
+        "float": "shadow-[0_12px_32px_rgba(0,0,0,0.12)]"
+      },
+      "gradients": {
+        "subtle_glow": "bg-gradient-to-tr from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-800"
+      }
+    },
+    "layout_strategies": {
+      "dashboard_grid": "grid grid-cols-1 md:grid-cols-[280px_1fr] min-h-screen",
+      "bento_grid": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+      "card_container": "rounded-xl border bg-card text-card-foreground shadow-sm p-6"
+    },
+    "motion": {
+      "page_transition": "animate-in fade-in slide-in-from-bottom-4 duration-500 ease-out",
+      "hover_lift": "transition-transform duration-200 hover:-translate-y-1",
+      "stagger_list": "stagger-children"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 rounded-md font-medium transition-colors",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 h-10 px-4 py-2 rounded-md font-medium transition-colors",
+      "ghost": "hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2 rounded-md font-medium transition-colors",
+      "destructive": "bg-destructive text-destructive-foreground hover:bg-destructive/90 h-10 px-4 py-2 rounded-md font-medium transition-colors"
+    },
+    "cards": {
+      "metric": "p-6 rounded-xl border bg-card shadow-sm flex flex-col gap-2",
+      "chart": "p-6 rounded-xl border bg-card shadow-sm h-[400px]"
+    },
+    "inputs": {
+      "default": "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.pexels.com/photos/35534779/pexels-photo-35534779.jpeg",
+        "description": "Modern corporate skyscraper, low angle, blue sky reflection. Use for Login/Landing page background."
+      },
+      {
+        "category": "team_meeting",
+        "url": "https://images.pexels.com/photos/3184649/pexels-photo-3184649.jpeg",
+        "description": "Diverse team in a meeting room. Use for 'About' or 'Team' section."
+      },
+      {
+        "category": "logo_placeholder_1",
+        "url": "https://images.pexels.com/photos/8998295/pexels-photo-8998295.jpeg",
+        "description": "Minimalist tech logo. Use for portfolio company icons."
+      },
+      {
+        "category": "logo_placeholder_2",
+        "url": "https://images.pexels.com/photos/9949424/pexels-photo-9949424.jpeg",
+        "description": "Abstract geometric logo. Use for portfolio company icons."
+      }
+    ],
+    "icons": {
+      "library": "lucide-react",
+      "preferred_icons": ["TrendingUp", "ShieldAlert", "Building2", "PieChart", "Activity", "Users", "FileText", "Settings"]
+    }
+  },
+  "instructions_to_main_agent": {
+    "general": "You are building a high-end financial risk assessment dashboard. The aesthetic should be 'Deloitte meets Modern SaaS'. Prioritize clarity, data density, and professional typography.",
+    "layout_rules": [
+      "Use the 'Control Room' grid for the main dashboard: dense, information-rich, but organized.",
+      "Use the 'Tetris' grid for the landing page: asymmetrical, artistic, engaging.",
+      "Always use a sidebar layout for the authenticated app area.",
+      "Ensure all charts have a clear title, legend, and tooltip."
+    ],
+    "component_rules": [
+      "Customize Shadcn components to match the 'Playfair Display' + 'Manrope' typography system.",
+      "Use 'sonner' for all toast notifications.",
+      "Use 'recharts' (via Shadcn charts) for all data visualization.",
+      "Ensure all interactive elements have 'data-testid' attributes."
+    ],
+    "color_rules": [
+      "Use the 'risk_low', 'risk_medium', 'risk_high' colors strictly for risk indicators.",
+      "Do not use gradients for backgrounds; use them only for subtle accents or active states.",
+      "Ensure text contrast meets WCAG AA standards."
+    ]
+  },
+  "universal_guidelines": {
+    "do_not": [
+      "Do not use 'Inter' for headings.",
+      "Do not use generic centered layouts.",
+      "Do not use full-screen gradients.",
+      "Do not use AI emojis."
+    ],
+    "must_do": [
+      "Use 'Playfair Display' for all H1-H3 headings.",
+      "Use 'Manrope' for all body text and data tables.",
+      "Add micro-interactions to all buttons and cards.",
+      "Use 'data-testid' for testing."
+    ]
+  }
+}
